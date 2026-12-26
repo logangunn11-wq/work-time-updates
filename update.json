@@ -1,10 +1,10 @@
 {
   "format": 1,
-  "version": "0.4.1",
+  "version": "0.4.2",
   "minShell": 1,
-  "file": "work-time-0.4.1.asar",
-  "size": 8272653,
-  "sha256": "43364db9c0c1cede5e49338cd1c842b7e00a1bd8fb47f0a95ad2b255c07a007d",
-  "notes": "A test of updating by restart. Nothing else changed.",
-  "date": "2026-12-26T22:28:47.712Z"
+  "file": "work-time-0.4.2.asar",
+  "size": 8280432,
+  "sha256": "bd4c88fc12a257b9bb614fdaf08d73acf41d855976e26ed56e52200601262069",
+  "notes": "Find your project folders from the Projects page",
+  "date": "2026-12-26T22:41:05.104Z"
 }
