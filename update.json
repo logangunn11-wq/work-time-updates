@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "version": "0.4.1",
+  "minShell": 1,
+  "file": "work-time-0.4.1.asar",
+  "size": 8272653,
+  "sha256": "43364db9c0c1cede5e49338cd1c842b7e00a1bd8fb47f0a95ad2b255c07a007d",
+  "notes": "A test of updating by restart. Nothing else changed.",
+  "date": "2026-12-26T22:28:47.712Z"
+}
