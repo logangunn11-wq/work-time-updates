@@ -1,10 +1,10 @@
 {
   "format": 1,
-  "version": "0.5.2",
+  "version": "0.5.3",
   "minShell": 1,
-  "file": "work-time-0.5.2.asar",
-  "size": 8386113,
-  "sha256": "ad2a828f64fbc3978b3caaba10e8ede1d9f112f93375f2e59f92205656978395",
-  "notes": "Voice typing, effort levels, and Opus 5.5 or 5.6",
-  "date": "2026-12-27T02:02:04.835Z"
+  "file": "work-time-0.5.3.asar",
+  "size": 8387691,
+  "sha256": "884a7542cee85e9ff56fd3cd78ccd408d73f8272f7af6eeb933b0fc6c6dd3737",
+  "notes": "The microphone button works on the first press",
+  "date": "2026-12-27T03:40:18.368Z"
 }
