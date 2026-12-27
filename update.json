@@ -1,10 +1,10 @@
 {
   "format": 1,
-  "version": "0.4.6",
+  "version": "0.5.0",
   "minShell": 1,
-  "file": "work-time-0.4.6.asar",
-  "size": 8316396,
-  "sha256": "1aada647145833adaf375c3f9f8d8ae6824a996f891a9b2451db1c474fb53fb8",
-  "notes": "Every AI follows a project's own rules file",
-  "date": "2026-12-27T00:55:17.147Z"
+  "file": "work-time-0.5.0.asar",
+  "size": 8354396,
+  "sha256": "023f93f95d8711cfcef2282a9c25f397ee53dd39df1e6975c30d817fb772490a",
+  "notes": "Projects in the sidebar, each with a main chat and its threads",
+  "date": "2026-12-27T01:28:44.089Z"
 }
