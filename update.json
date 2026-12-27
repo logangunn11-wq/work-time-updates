@@ -1,10 +1,10 @@
 {
   "format": 1,
-  "version": "0.4.4",
+  "version": "0.4.5",
   "minShell": 1,
-  "file": "work-time-0.4.4.asar",
-  "size": 8315298,
-  "sha256": "78b96ff4ad765ab12240033ff7e6a440bf9c242586d7b1bc2fa72eb10b02b902",
-  "notes": "Brings in the chats of your copied Claude projects",
-  "date": "2026-12-27T00:35:15.652Z"
+  "file": "work-time-0.4.5.asar",
+  "size": 8315337,
+  "sha256": "1eaacef0288516d76bd53031b8a7c27e992ab974ba46062993f0221af1506e04",
+  "notes": "Old chats start with an AI already picked",
+  "date": "2026-12-27T00:39:13.318Z"
 }
