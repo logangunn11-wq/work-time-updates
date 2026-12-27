@@ -1,10 +1,10 @@
 {
   "format": 1,
-  "version": "0.4.5",
+  "version": "0.4.6",
   "minShell": 1,
-  "file": "work-time-0.4.5.asar",
-  "size": 8315337,
-  "sha256": "1eaacef0288516d76bd53031b8a7c27e992ab974ba46062993f0221af1506e04",
-  "notes": "Old chats start with an AI already picked",
-  "date": "2026-12-27T00:39:13.318Z"
+  "file": "work-time-0.4.6.asar",
+  "size": 8316396,
+  "sha256": "1aada647145833adaf375c3f9f8d8ae6824a996f891a9b2451db1c474fb53fb8",
+  "notes": "Every AI follows a project's own rules file",
+  "date": "2026-12-27T00:55:17.147Z"
 }
