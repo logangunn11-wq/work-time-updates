@@ -1,10 +1,10 @@
 {
   "format": 1,
-  "version": "0.4.3",
+  "version": "0.4.4",
   "minShell": 1,
-  "file": "work-time-0.4.3.asar",
-  "size": 8305457,
-  "sha256": "f3c6b680d8cd7898ae0b5ec3203c80f85e3840db647059b86253f131b3fcbe01",
-  "notes": "Brings in your claude.ai projects and chats from Claude's new export",
-  "date": "2026-12-27T00:09:53.230Z"
+  "file": "work-time-0.4.4.asar",
+  "size": 8315298,
+  "sha256": "78b96ff4ad765ab12240033ff7e6a440bf9c242586d7b1bc2fa72eb10b02b902",
+  "notes": "Brings in the chats of your copied Claude projects",
+  "date": "2026-12-27T00:35:15.652Z"
 }
