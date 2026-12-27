@@ -1,10 +1,10 @@
 {
   "format": 1,
-  "version": "0.5.0",
+  "version": "0.5.1",
   "minShell": 1,
-  "file": "work-time-0.5.0.asar",
-  "size": 8354396,
-  "sha256": "023f93f95d8711cfcef2282a9c25f397ee53dd39df1e6975c30d817fb772490a",
-  "notes": "Projects in the sidebar, each with a main chat and its threads",
-  "date": "2026-12-27T01:28:44.089Z"
+  "file": "work-time-0.5.1.asar",
+  "size": 8371345,
+  "sha256": "9769cb77e139959e4990541e4bfeb41fabe138c996537e3635f9052c36cbe90c",
+  "notes": "Big asks in a project's main chat start their own threads",
+  "date": "2026-12-27T01:41:55.936Z"
 }
