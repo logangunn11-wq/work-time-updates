@@ -1,10 +1,10 @@
 {
   "format": 1,
-  "version": "0.5.1",
+  "version": "0.5.2",
   "minShell": 1,
-  "file": "work-time-0.5.1.asar",
-  "size": 8371345,
-  "sha256": "9769cb77e139959e4990541e4bfeb41fabe138c996537e3635f9052c36cbe90c",
-  "notes": "Big asks in a project's main chat start their own threads",
-  "date": "2026-12-27T01:41:55.936Z"
+  "file": "work-time-0.5.2.asar",
+  "size": 8386113,
+  "sha256": "ad2a828f64fbc3978b3caaba10e8ede1d9f112f93375f2e59f92205656978395",
+  "notes": "Voice typing, effort levels, and Opus 5.5 or 5.6",
+  "date": "2026-12-27T02:02:04.835Z"
 }
